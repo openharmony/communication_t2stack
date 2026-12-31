@@ -37,16 +37,7 @@
         "mbedtls",
         "openssl"
       ],
-      "third_party": [
-        "cJSON",
-        "json",
-        "mbedtls",
-        "openssl",
-        "bounds_checking_function",
-        "sqlite",
-        "zlib",
-        "libnl"
-      ]
+      "third_party": []
     },
     "build": {
       "modules" : [
